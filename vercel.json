@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "destination": "https://www.texasyouthsummit.com/txys-2027",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "destination": "https://www.texasyouthsummit.com/txys-2027",
       "permanent": true
